@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Thiệp Cưới: Nam & Nữ</title>
+    
+    <meta property="og:image" content="LINK_ANH_CUOI_DEP_NHAT_CUA_BAN">
+    <meta property="og:title" content="Mời bạn đến dự đám cưới của Nam & Nữ">
+    <meta property="og:description" content="25.12.2025 - Sự hiện diện của bạn là niềm vui của chúng tôi.">
+
+    <style>
+        /* Thiết lập tràn màn hình, không cuộn trang ngoài */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; 
+            background-color: #fffaf0; /* Màu nền chờ load */
+        }
+        
+        /* Iframe chiếm trọn màn hình */
+        iframe {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            z-index: 9999;
+        }
+
+        /* Loading Spinner trong lúc chờ Google Script tải */
+        #loader {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            font-family: sans-serif;
+            color: #D4AF37;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loader">
+        <svg width="50" height="50" viewBox="0 0 50 50">
+            <path fill="#D4AF37" d="M25.251,6.461c-10.318,0-18.683,8.365-18.683,18.683h4.068c0-8.071,6.543-14.615,14.615-14.615V6.461z">
+            <animateTransform attributeType="xml" attributeName="transform" type="rotate" from="0 25 25" to="360 25 25" dur="0.6s" repeatCount="indefinite"/>
+            </path>
+        </svg>
+        <p style="margin-top:10px;">Đang tải thiệp...</p>
+    </div>
+
+    <iframe 
+        src="https://script.google.com/macros/s/AKfycbyAMYs_FMGdi7TUqaos5-m-feGR4lMw2wbC5pSgCdDiG8F2Ei_fCFiHGXxggBq1eY4n/exec" 
+        onload="document.getElementById('loader').style.display='none';"
+        allow="autoplay">
+    </iframe>
+
+</body>
+</html>
